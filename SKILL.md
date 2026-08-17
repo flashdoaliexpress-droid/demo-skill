@@ -1,5 +1,5 @@
 ---
-name: arquitetura-demo-skill
+name: demo-skill
 description: Cria sites demo completos para escritórios de arquitetura e design de interiores usando o template editorial incluído na própria skill. Use quando o usuário pedir uma demo, landing page ou portfólio para arquiteto, designer de interiores ou studio, especialmente a partir de Instagram, identidade visual, logo, imagens e informações de contato.
 ---
 

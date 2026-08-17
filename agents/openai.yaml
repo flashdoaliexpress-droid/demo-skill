@@ -1,6 +1,6 @@
 interface:
   display_name: "Demo de Arquitetura"
   short_description: "Crie sites demo com um template editorial"
-  default_prompt: "Use $arquitetura-demo-skill para criar um site demo de arquitetura a partir da marca e do conteúdo do lead."
+  default_prompt: "Use $demo-skill para criar um site demo de arquitetura a partir da marca e do conteúdo do lead."
 policy:
   allow_implicit_invocation: true
