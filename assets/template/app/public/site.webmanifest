@@ -1,0 +1,22 @@
+{
+  "name": "Studio Exemplo",
+  "short_name": "Studio Exemplo",
+  "description": "Conteúdo inteiramente fictício para demonstração técnica do template.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#C85A32",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

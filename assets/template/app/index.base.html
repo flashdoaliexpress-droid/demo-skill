@@ -1,0 +1,75 @@
+<!doctype html>
+<!--
+  Shell do site. NÃO editar o `index.html` — ele é gerado a partir deste arquivo
+  por `demos/scripts/montar.mjs` e sobrescrito a cada montagem.
+  Os marcadores em chaves duplas são preenchidos com os dados do lead.
+-->
+<html lang="{{IDIOMA}}" class="{{HTML_CLASS}}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="{{COR_TEMA}}" />
+    <meta name="author" content="{{MARCA}}" />
+    <meta name="robots" content="{{ROBOTS}}" />
+
+    <title>{{TITULO}}</title>
+    <meta name="description" content="{{DESCRICAO}}" />
+    <link rel="canonical" href="{{URL}}/" />
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="{{MARCA}}" />
+    <meta property="og:locale" content="{{LOCALE}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{URL}}/" />
+    <meta property="og:title" content="{{TITULO}}" />
+    <meta property="og:description" content="{{DESCRICAO}}" />
+    <meta property="og:image" content="{{OG_IMAGE}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{MARCA}}" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{TITULO}}" />
+    <meta name="twitter:description" content="{{DESCRICAO}}" />
+    <meta name="twitter:image" content="{{OG_IMAGE}}" />
+
+    <!-- Favicon: neutro por enquanto (SVG em branco, sem marca de outro lead) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="{{FONTES_URL}}" rel="stylesheet" />
+    <link href="{{FONTES_FALLBACK_URL}}" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <style>{{FONTES_LOCAL}}</style>
+
+    <!--
+      Overrides da demo: o conteúdo de `demos/leads/<slug>/overrides.css`, quando
+      o arquivo existe. Correção pedida pra um lead específico mora ali e não
+      contamina os outros. Vazio na maioria das montagens.
+      Vem depois das fontes e antes do app, pra ganhar da folha do template.
+    -->
+    <style>{{OVERRIDES_CSS}}</style>
+
+    <!-- Schema.org: LocalBusiness -->
+    <script type="application/ld+json">
+      {{JSONLD}}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

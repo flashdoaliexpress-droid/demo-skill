@@ -1,0 +1,176 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-on-background font-body-md antialiased;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    color-scheme: dark;
+  }
+
+  ::selection {
+    background-color: #C4982A;
+    color: #0D0B09;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+  }
+
+  /*
+   * Modo dark: filete branco fino entre seções irmãs, ecoando a moldura
+   * editorial do carrossel de referência. Sutil (opacidade 8%) pra dar ritmo
+   * sem virar decoração. No modo light default nada é aplicado.
+   */
+  .modo-dark section + section {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  /*
+   * Fonte de título com um peso só (Poiret One, por exemplo). Os tokens de
+   * display pedem 500/600 e o navegador engrossaria o traço na marra, o que
+   * destrói justamente a fineza dessas fontes. A classe é posta pelo montar.
+   */
+  .titulo-peso-unico :is(h1, h2, h3, h4, h5, h6):not(.font-apoio),
+  .titulo-peso-unico
+    :is([class*="font-display"], [class*="font-headline"]):not(.font-apoio) {
+    font-weight: 400;
+  }
+
+  /*
+   * Título em itálico. Existe pra fontes editoriais (Bodoni Moda, Playfair) em
+   * que o italic tem desenho próprio e não é só inclinação. A classe é posta
+   * pelo montar quando `tema.italicoTitulo` é true no lead.
+   */
+  .titulo-italico :is(h1, h2, h3, h4, h5, h6):not(.font-apoio),
+  .titulo-italico
+    :is([class*="font-display"], [class*="font-headline"]):not(.font-apoio) {
+    font-style: italic;
+  }
+
+  /*
+   * Realce dos títulos sem filete. O template padrão sublinha uma palavra do
+   * H2/H3 com border-b pra dar assinatura visual; leads de paleta minimalista
+   * pedem os títulos limpos. Classe posta pelo montar quando
+   * `tema.tituloSemSublinhado` é true no lead.
+   */
+  .titulo-sem-sublinhado :is(h1, h2, h3) span[class*="border-b"] {
+    border-bottom-width: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  /*
+   * Arredondamento das caixas, vindo de `tema.arredondamento` no lead. Classe
+   * posta pelo montar. `suave` é o default do template (8px), então só `reto`
+   * precisa de regra: zera as caixas pra identidade de traço duro.
+   *
+   * Mira só `rounded-md` e `rounded-lg`, que é onde ficam os cards e o painel
+   * da MenuPill. Os `rounded-full` ficam de fora de propósito: são controles
+   * circulares (play do podcast, alça do comparador antes/depois) e virariam
+   * quadrado sem sentido nenhum.
+   */
+  .raio-reto :is([class*="rounded-md"], [class*="rounded-lg"]) {
+    border-radius: 0;
+  }
+
+  /*
+   * Densidade compacta: quando a imagem lateral de Sobre + Manifesto está em
+   * `object-contain` pra preservar proporção, o texto ao lado precisa caber
+   * num bloco baixo — senão sobra letterbox exagerado. A classe é posta pelo
+   * montar quando `tema.densidade` é "compacto" no lead. Só afeta as duas
+   * seções e só a partir do desktop (lg:), onde as duas colunas aparecem.
+   *
+   * Zera o padding vertical do texto pra as imagens (que ficam em
+   * `absolute inset-0` dentro dos seus containers) encostarem na hero em cima,
+   * na section de Serviços embaixo, e se tocarem na divisória Sobre/Manifesto.
+   * Encolhe fonte e margens sem tirar informação.
+   */
+  @media (min-width: 1024px) {
+    .densidade-compacto :is(#sobre, #manifesto) [data-entra="direita"],
+    .densidade-compacto :is(#sobre, #manifesto) [data-entra="esquerda"] {
+      padding-top: 2.5rem;
+      padding-bottom: 2.5rem;
+    }
+
+    .densidade-compacto #sobre,
+    .densidade-compacto #manifesto {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+
+    /* H2 do Sobre e Manifesto: 44 → 32 */
+    .densidade-compacto :is(#sobre, #manifesto) h2 {
+      font-size: 32px !important;
+      line-height: 1.15 !important;
+      margin-bottom: 1.25rem !important;
+    }
+
+    /* Parágrafos do corpo do Sobre e Manifesto: body-lg → body-md */
+    .densidade-compacto :is(#sobre, #manifesto) p {
+      font-size: 15px !important;
+      line-height: 1.55 !important;
+    }
+
+    /* Reduz o espaçamento entre parágrafos do Sobre */
+    .densidade-compacto #sobre .space-y-5 > * + * {
+      margin-top: 0.75rem !important;
+    }
+
+    /* Margens genéricas: encolhe o mb-8/mb-12 do bloco de texto */
+    .densidade-compacto :is(#sobre, #manifesto) .mb-8 {
+      margin-bottom: 1rem !important;
+    }
+    .densidade-compacto :is(#sobre, #manifesto) .mb-12 {
+      margin-bottom: 1.5rem !important;
+    }
+    .densidade-compacto :is(#sobre, #manifesto) .mt-10 {
+      margin-top: 1.25rem !important;
+    }
+    .densidade-compacto :is(#sobre, #manifesto) .mt-8 {
+      margin-top: 1rem !important;
+    }
+    .densidade-compacto :is(#sobre, #manifesto) .mt-6 {
+      margin-top: 0.5rem !important;
+    }
+    .densidade-compacto :is(#sobre, #manifesto) .pt-5 {
+      padding-top: 0.75rem !important;
+    }
+
+    /* Métricas do Sobre: número e rótulo mais discretos */
+    .densidade-compacto #sobre [class*="text-[64px]"],
+    .densidade-compacto #sobre [class*="text-\\[64px\\]"] {
+      font-size: 40px !important;
+    }
+
+    /* Pilares do Manifesto: gap menor */
+    .densidade-compacto #manifesto .gap-x-8 {
+      column-gap: 1rem !important;
+    }
+    .densidade-compacto #manifesto .gap-y-8 {
+      row-gap: 1rem !important;
+    }
+
+    /* Container da imagem no Sobre solo: encosta em cima */
+    .densidade-compacto #sobre .mt-10.lg\\:mt-0 {
+      margin-top: 0 !important;
+    }
+    .densidade-compacto #sobre [class*="min-h-[720px]"] {
+      min-height: 0 !important;
+    }
+  }
+}
+
+@layer utilities {
+  .container-max {
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

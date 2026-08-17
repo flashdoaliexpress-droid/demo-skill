@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+  Shell do site. NÃO editar o `index.html` — ele é gerado a partir deste arquivo
+  por `demos/scripts/montar.mjs` e sobrescrito a cada montagem.
+  Os marcadores em chaves duplas são preenchidos com os dados do lead.
+-->
+<html lang="pt-BR" class="titulo-peso-unico raio-reto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#C85A32" />
+    <meta name="author" content="Studio Exemplo" />
+    <meta name="robots" content="noindex,nofollow" />
+
+    <title>Studio Exemplo · Arquitetura e Interiores</title>
+    <meta name="description" content="Conteúdo fictício usado apenas para validar o template da skill." />
+    <link rel="canonical" href="https://example.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Studio Exemplo" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:title" content="Studio Exemplo · Arquitetura e Interiores" />
+    <meta property="og:description" content="Conteúdo fictício usado apenas para validar o template da skill." />
+    <meta property="og:image" content="https://example.com/lead/og.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Studio Exemplo" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Studio Exemplo · Arquitetura e Interiores" />
+    <meta name="twitter:description" content="Conteúdo fictício usado apenas para validar o template da skill." />
+    <meta name="twitter:image" content="https://example.com/lead/og.svg" />
+
+    <!-- Favicon: neutro por enquanto (SVG em branco, sem marca de outro lead) -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3C/svg%3E"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap" rel="stylesheet" />
+    <link href="" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <style></style>
+
+    <!--
+      Overrides da demo: o conteúdo de `demos/leads/<slug>/overrides.css`, quando
+      o arquivo existe. Correção pedida pra um lead específico mora ali e não
+      contamina os outros. Vazio na maioria das montagens.
+      Vem depois das fontes e antes do app, pra ganhar da folha do template.
+    -->
+    <style></style>
+
+    <!-- Schema.org: LocalBusiness -->
+    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://example.com/#business",
+  "name": "Studio Exemplo",
+  "description": "Conteúdo inteiramente fictício para demonstração técnica do template.",
+  "url": "https://example.com/",
+  "image": "https://example.com/lead/og.svg",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cidade",
+    "addressRegion": "UF",
+    "addressCountry": "BR"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Cidade"
+    },
+    {
+      "@type": "Country",
+      "name": "Brasil"
+    }
+  ],
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Studio Exemplo",
+      "jobTitle": "Conteúdo fictício"
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-tsbuild-node/
+.env
+.env.*
+!.env.example
+*.log
+.vercel/
+demos/
+conferir-*.png

@@ -1,0 +1,349 @@
+{
+  "slug": "exemplo",
+  "tema": {
+    "corBase": "#C85A32",
+    "corAcento": "#FFFFFF",
+    "corDetalhe": "#FF6634",
+    "corBloco": "#171717",
+    "fonteTitulo": "Montserrat",
+    "fonteCorpo": "Montserrat",
+    "fonteApoio": "Montserrat",
+    "fonteProvedor": "google",
+    "pesosTitulo": "300",
+    "modo": "light",
+    "arredondamento": "reto",
+    "detalhes": "vivo"
+  },
+  "marca": {
+    "nome": "Studio Exemplo",
+    "monograma": "SE",
+    "logoEscura": "/lead/logo.svg",
+    "logoClara": "/lead/logo-branco.svg"
+  },
+  "contato": {
+    "cidade": "Cidade",
+    "uf": "UF",
+    "localizacao": "CIDADE · UF",
+    "whatsapp": "",
+    "whatsappRotulo": "Adicionar contato",
+    "whatsappMensagem": "Olá, gostaria de conversar sobre um projeto.",
+    "instagram": {
+      "url": "https://example.com",
+      "handle": "@studioexemplo"
+    }
+  },
+  "site": {
+    "url": "https://example.com",
+    "noindex": true,
+    "ogImage": "/lead/og.svg",
+    "corTema": "#C85A32",
+    "idioma": "pt-BR"
+  },
+  "seo": {
+    "rotas": {
+      "/": {
+        "title": "Studio Exemplo · Arquitetura e Interiores",
+        "description": "Conteúdo fictício usado apenas para validar o template da skill."
+      },
+      "/sobre": {
+        "title": "Sobre · Studio Exemplo",
+        "description": "Página de exemplo para validar o template."
+      },
+      "/manifesto": {
+        "title": "Manifesto · Studio Exemplo",
+        "description": "Página de exemplo para validar o template."
+      },
+      "/servicos": {
+        "title": "Serviços · Studio Exemplo",
+        "description": "Página de exemplo para validar o template."
+      },
+      "/contato": {
+        "title": "Contato · Studio Exemplo",
+        "description": "Página de exemplo para validar o template."
+      },
+      "/projetos": {
+        "title": "Projetos · Studio Exemplo",
+        "description": "Página de exemplo para validar o template."
+      }
+    },
+    "descricaoNegocio": "Conteúdo inteiramente fictício para demonstração técnica do template.",
+    "faixaPreco": "$$$"
+  },
+  "intro": {
+    "logo": "/lead/logo-branco.svg",
+    "animacao": "revelar"
+  },
+  "hero": {
+    "titulo": "ESPAÇOS PENSADOS PARA",
+    "destaque": "A VIDA QUE ACONTECE.",
+    "imagemAlt": "Composição geométrica temporária que deve ser substituída.",
+    "imagens": [
+      {
+        "desktop": "/lead/hero-desktop.svg",
+        "mobile": "/lead/hero-mobile.svg"
+      },
+      {
+        "desktop": "/lead/hero-2-desktop.svg",
+        "mobile": "/lead/hero-2-mobile.svg"
+      }
+    ]
+  },
+  "sobre": {
+    "olho": "Sobre o studio",
+    "titulo": {
+      "antes": "ARQUITETURA QUE COMEÇA",
+      "realce": "PELA ESCUTA.",
+      "depois": ""
+    },
+    "paragrafos": [
+      "Este é um conteúdo fictício usado para demonstrar a estrutura editorial do template.",
+      "Substitua este texto por informações confirmadas sobre o profissional, o processo e o território de atuação.",
+      "Nenhuma afirmação desta demonstração deve permanecer em um site entregue a um cliente real."
+    ],
+    "metricas": [
+      {
+        "numero": 1,
+        "prefixo": "+",
+        "rotulo": "Métrica confirmada"
+      },
+      {
+        "numero": 1,
+        "rotulo": "Ano de referência"
+      },
+      {
+        "numero": 100,
+        "sufixo": "%",
+        "rotulo": "Conteúdo demonstrativo"
+      }
+    ],
+    "credenciais": {
+      "principal": "STUDIO EXEMPLO",
+      "complemento": "Conteúdo fictício"
+    },
+    "frentes": [
+      "Arquitetura",
+      "Interiores",
+      "Acompanhamento"
+    ],
+    "equipe": {
+      "titulo": "Substitua pela equipe real",
+      "nota": "Use apenas nomes, cargos e imagens autorizados.",
+      "pessoas": [
+        {
+          "nome": "Studio Exemplo",
+          "cargo": "Conteúdo fictício",
+          "foco": "Este bloco demonstra como a apresentação da equipe aparece no template.",
+          "foto": "/lead/sobre.svg",
+          "fotoPosicao": "50% 50%"
+        }
+      ]
+    },
+    "cta": {
+      "texto": "VER OS SERVIÇOS",
+      "href": "#servicos"
+    }
+  },
+  "manifesto": {
+    "titulo": {
+      "antes": "FORMA, FUNÇÃO E",
+      "realce": "INTENÇÃO.",
+      "depois": ""
+    },
+    "paragrafo": "Use este espaço para apresentar uma convicção específica do profissional e conectá-la à forma como o projeto é conduzido.",
+    "pilares": [
+      {
+        "titulo": "ESCUTA",
+        "descricao": "Entender necessidades e prioridades antes de desenhar."
+      },
+      {
+        "titulo": "CLAREZA",
+        "descricao": "Organizar decisões para que o cliente compreenda o processo."
+      },
+      {
+        "titulo": "TÉCNICA",
+        "descricao": "Detalhar o necessário para orientar a execução."
+      }
+    ],
+    "cta": {
+      "texto": "VER OS PROJETOS",
+      "href": "#projetos"
+    },
+    "imagemAlt": "Composição geométrica temporária que deve ser substituída.",
+    "layoutImagem": "lado",
+    "imagem": "/lead/manifesto.svg"
+  },
+  "servicos": {
+    "titulo": {
+      "antes": "O QUE O STUDIO",
+      "realce": "PODE ENTREGAR.",
+      "depois": ""
+    },
+    "paragrafo": "Mantenha somente os serviços realmente oferecidos pelo profissional.",
+    "variante": "contorno",
+    "itens": [
+      {
+        "index": "01",
+        "icone": "architecture",
+        "titulo": "PROJETO ARQUITETÔNICO",
+        "descricao": "Descrição objetiva do escopo e do que o cliente recebe."
+      },
+      {
+        "index": "02",
+        "icone": "chair",
+        "titulo": "DESIGN DE INTERIORES",
+        "descricao": "Descrição objetiva do escopo e do que o cliente recebe."
+      },
+      {
+        "index": "03",
+        "icone": "engineering",
+        "titulo": "ACOMPANHAMENTO",
+        "descricao": "Descrição objetiva do escopo e do que o cliente recebe."
+      }
+    ]
+  },
+  "banner": {
+    "olho": "Uma entrega bem definida",
+    "titulo": {
+      "antes": "DECISÕES CLARAS",
+      "realce": "ANTES DA OBRA.",
+      "depois": ""
+    },
+    "paragrafo": "Explique aqui o benefício concreto do processo adotado pelo profissional.",
+    "imagemAlt": "Composição geométrica temporária que deve ser substituída.",
+    "imagem": "/lead/banner-desktop.svg",
+    "imagemMobile": "/lead/banner-mobile.svg"
+  },
+  "projetos": {
+    "titulo": {
+      "antes": "PROJETOS COM",
+      "realce": "CONTEXTO E IDENTIDADE.",
+      "depois": ""
+    },
+    "verTodos": "VER TODOS OS PROJETOS",
+    "layout": "cinema",
+    "direcao": "esquerda",
+    "itens": [
+      {
+        "slug": "projeto-exemplo",
+        "titulo": "PROJETO EXEMPLO",
+        "subtitulo": "Conteúdo fictício",
+        "local": "Cidade · UF",
+        "cidade": "Cidade, UF",
+        "ano": "2026",
+        "categoria": "residencial",
+        "area": "00 m²",
+        "status": "Demonstração",
+        "descricao": [
+          "Este projeto é inteiramente fictício e existe apenas para validar o componente de portfólio.",
+          "Substitua capa, galeria, título e descrição antes de entregar ou publicar a demo."
+        ],
+        "capa": "/lead/projeto-exemplo-capa.svg",
+        "galeria": [
+          "/lead/projeto-exemplo-2.svg"
+        ]
+      }
+    ]
+  },
+  "depoimentos": {
+    "olho": "Conteúdo demonstrativo",
+    "titulo": {
+      "antes": "QUEM JÁ VIVEU",
+      "realce": "ESSA ENTREGA.",
+      "depois": ""
+    },
+    "layout": "minimal",
+    "itens": [
+      {
+        "texto": "Depoimento anônimo e demonstrativo. Substitua por prova social autorizada ou mantenha a indicação de demonstração."
+      },
+      {
+        "texto": "O texto deve descrever uma mudança concreta percebida durante o processo do projeto."
+      },
+      {
+        "texto": "Nunca atribua uma fala fictícia a uma pessoa, empresa ou cliente identificável."
+      }
+    ]
+  },
+  "ctaFinal": {
+    "titulo": {
+      "antes": "VAMOS CONVERSAR SOBRE",
+      "realce": "O SEU PROJETO.",
+      "depois": ""
+    },
+    "paragrafo": "Substitua pelo convite real do profissional e configure o canal correto de contato.",
+    "botao": "ADICIONAR CONTATO",
+    "href": "https://example.com",
+    "imagemAlt": "Composição geométrica temporária que deve ser substituída.",
+    "imagem": "/lead/cta-final.svg",
+    "fundo": "claro",
+    "corBotao": "#AB4D2B",
+    "corBotaoTexto": "#FFFFFF"
+  },
+  "rodape": {
+    "links": [
+      {
+        "label": "Sobre",
+        "href": "#sobre"
+      },
+      {
+        "label": "Projetos",
+        "href": "#projetos"
+      },
+      {
+        "label": "Serviços",
+        "href": "#servicos"
+      },
+      {
+        "label": "Contato",
+        "href": "#contato"
+      }
+    ],
+    "copyright": "STUDIO EXEMPLO",
+    "rotuloRedes": "Canais oficiais",
+    "fundo": "claro",
+    "redes": [
+      {
+        "tipo": "instagram",
+        "url": "https://example.com",
+        "rotulo": "Substituir pelo Instagram oficial"
+      }
+    ]
+  },
+  "menuPill": {
+    "links": [
+      {
+        "texto": "Sobre",
+        "href": "#sobre"
+      },
+      {
+        "texto": "Manifesto",
+        "href": "#manifesto"
+      },
+      {
+        "texto": "Serviços",
+        "href": "#servicos"
+      },
+      {
+        "texto": "Projetos",
+        "href": "#projetos"
+      },
+      {
+        "texto": "Contato",
+        "href": "#contato"
+      }
+    ],
+    "secundarios": [
+      {
+        "texto": "Instagram",
+        "href": "https://example.com"
+      }
+    ],
+    "cta": {
+      "texto": "ADICIONAR CONTATO",
+      "href": "https://example.com"
+    },
+    "trocaEm": "sobre",
+    "escondeEm": "contato",
+    "marcaTexto": "STUDIO"
+  }
+}
